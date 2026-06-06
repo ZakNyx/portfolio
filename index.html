@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zakaria Ihirri — Software Developer</title>
+    <meta name="description" content="Zakaria Ihirri — Software developer, 42 School student from Morocco. Building full-stack web applications and systems software." />
+    <meta property="og:title" content="Zakaria Ihirri — Software Developer" />
+    <meta property="og:description" content="Software developer, 42 School student. Building full-stack web applications and systems software." />
+    <!-- Prevent FOUC: apply dark/light class before render -->
+    <script>
+      (function() {
+        var saved = localStorage.getItem('portfolio-theme');
+        var isDark = saved === 'dark';
+        if (isDark) {
+          document.documentElement.classList.add('dark');
+          document.documentElement.style.background = '#09090f';
+        } else {
+          document.documentElement.classList.add('light');
+          document.documentElement.style.background = '#fafafa';
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
